@@ -34,3 +34,35 @@ The factorial of a number was implemented using both iterative and recursive met
 
 Conclusion
 Thus, the factorial of a given number was successfully calculated using both iterative and recursive methods. Both methods produce the same result, but the iterative method is more space-efficient, while the recursive method is simpler and demonstrates the concept of recursion. Therefore, the iterative approach is generally preferable when memory efficiency is important.
+
+PRACTICAL-5
+
+summary Greedy Approach: Fails when larger coin choices bypass optimal smaller combinations (e.g., target 6 with coins [1, 3, 4]).Recursion & Memoization: Top-down technique that caches repeated subproblem values to avoid redundant tree branches.Tabulation (Bottom-Up DP): Iteratively builds a 1D array where each index tracks the optimal result for sub-amounts up to the target.Complexity: Achieves an efficient (O(N \times C)) time complexity and O(N) space complexity (where N is the target amount and C is coin types) conclusion Optimal Substructure: The optimal solution for a target amount directly relies on the optimal solutions of smaller remaining sub-amounts.Core Paradigm: It stands as a benchmark model for the unbounded knapsack problem where items (coins) are indefinitely reusable.Efficiency: Tabulation eliminates recursion stack overhead, providing optimal scalability for larger target inputs.
+
+PRATICAL-6
+
+Summary The Chain Matrix Multiplication problem was solved using Dynamic Programming. The main objective is to find the most efficient order of multiplying a sequence of matrices so that the total number of scalar multiplications is minimized. Since matrix multiplication is associative, different parenthesizations can produce the same final result but require different numbers of operations. Dynamic Programming stores the results of smaller matrix chains and uses them to solve larger chains efficiently.
+
+PRACTICAL-7
+
+summary Greedy Approach: Fails when larger coin choices bypass optimal smaller combinations (e.g., target 6 with coins [1, 3, 4]).Recursion & Memoization: Top-down technique that caches repeated subproblem values to avoid redundant tree branches.Tabulation (Bottom-Up DP): Iteratively builds a 1D array where each index tracks the optimal result for sub-amounts up to the target.Complexity: Achieves an efficient (O(N \times C)) time complexity and O(N) space complexity (where N is the target amount and C is coin types) conclusion Optimal Substructure: The optimal solution for a target amount directly relies on the optimal solutions of smaller remaining sub-amounts.Core Paradigm: It stands as a benchmark model for the unbounded knapsack problem where items (coins) are indefinitely reusable.Efficiency: Tabulation eliminates recursion stack overhead, providing optimal scalability for larger target inputs.
+
+PRATICAL-8
+
+Summary: BFS (Breadth-First Search) and DFS (Depth-First Search) are graph traversal algorithms used to systematically visit the nodes of a graph. BFS explores the graph level by level using a queue, whereas DFS explores one path as deeply as possible using recursion or a stack. Both algorithms can be implemented efficiently with a time complexity of O(V + E), where V is the number of vertices and E is the number of edges. They are widely used in applications such as path finding, network traversal, and graph analysis.
+
+PRATICAL-9
+
+Summary: Prim's Algorithm is a greedy algorithm used to find the Minimum Spanning Tree (MST) of a connected, weighted, undirected graph. It starts from any vertex and repeatedly selects the minimum-weight edge that connects a visited vertex to an unvisited vertex. The process continues until all vertices are connected without forming any cycles. It helps to minimize the total cost of connecting all vertices in a graph. Prim's Algorithm is widely used in network design, road construction, and electrical wiring. It is efficient for finding the minimum spanning tree of weighted graphs. Thus, Prim's Algorithm provides an effective way to connect all vertices with minimum total cost.
+
+PRATICAL-10
+
+Summary: Kruskal's Algorithm is a greedy algorithm used to find the Minimum Spanning Tree (MST) of a connected, weighted graph. It connects all vertices with the minimum total edge weight. First, all edges are sorted in ascending order of their weights. Then, the smallest-weight edges are selected one by one without forming cycles. The process continues until all vertices are connected with exactly V-1 edges. It is mainly used in network design, road construction and electrical wiring. The time complexity of Kruskal's Algorithm is O(E log E).
+
+PRATICAL-11
+
+Summary: The Floyd–Warshall algorithm is an efficient dynamic programming technique used to find the shortest paths between all pairs of vertices in a weighted graph. It checks all possible intermediate vertices to determine the minimum distance between every pair of nodes. The algorithm works with both positive and negative edge weights but does not support negative weight cycles. It updates the distance matrix step by step until the shortest distances are found. Its time complexity is \(O(V^3)\), where V represents the number of vertices. This algorithm is useful in network routing, transportation systems, and pathfinding applications. Thus, Floyd–Warshall provides a simple and systematic way to calculate shortest paths between all pairs of vertices.
+
+PRATICAL-12
+
+Summary: The Travelling Salesman Problem (TSP) is an important optimization problem used to find the shortest possible route that visits every city exactly once and returns to the starting city. It helps minimize the total travelling distance or cost. TSP can be solved using different techniques such as brute force, dynamic programming, and branch and bound. The problem becomes more complex as the number of cities increases. It has applications in transportation, logistics, delivery services, and route planning. By solving TSP, we can improve efficiency and reduce travel costs. Thus, TSP plays an important role in solving real-world routing and optimization problems.
